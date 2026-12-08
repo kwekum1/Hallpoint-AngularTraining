@@ -7,9 +7,15 @@
     "build": "ng build",
     "test": "ng test --no-watch --browsers=ChromeHeadless",
     "lint": "ng lint",
-    "e2e": "echo \"Protractor e2e was removed; use Playwright/Cypress if e2e coverage is needed.\""
+    "e2e": "echo \"Protractor e2e was removed; use Playwright/Cypress if e2e coverage is needed.\"",
+    "postinstall": "patch-package"
   },
   "private": true,
+  "overrides": {
+    "terser": "5.51.4",
+    "glob": "14.0.6",
+    "http-proxy-middleware": "4.2.2"
+  },
   "dependencies": {
     "@angular/animations": "^22.3.0",
     "@angular/common": "^22.3.0",
@@ -45,6 +51,7 @@
     "karma-coverage": "~2.2.1",
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.3.0",
+    "patch-package": "^8.0.1",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.46.4"
   }
